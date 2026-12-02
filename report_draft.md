@@ -5,11 +5,14 @@
 ## 1. Title
 **Current as a Function of Time of a Critically Damped Series RLC Circuit**
 
-Group: [Group name/number]  
-Members: [Names]  
+
+Members: [Lloyd M. Tagget]  
+         [Val Darin B. Novilla]  
+         [Jayson Baiten]  
+
 Course: Math 221 — Differential Equations  
-Instructor: [Instructor]  
-Date: [Date]
+Instructor: [Darwin Jone jupiter]  
+Date: [02/12/2026]
 
 ## 2. Introduction
 A series resistor-inductor-capacitor (RLC) circuit is a second-order electrical system. Its current and charge vary with time according to a differential equation obtained from Kirchhoff's Voltage Law. This project studies the current response of a critically damped series RLC circuit under a DC step voltage source. The analytical solution is used to generate a Python animation and a current-versus-time graph.
